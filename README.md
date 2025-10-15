@@ -53,7 +53,7 @@
 ## How to Run
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/Chaitu-Boss/Food-Seva.git
+git clone https://github.com/shah-aagam/Food-Seva.git
 cd Food-Seva
 ```
 ### 2️⃣ Install Dependencies
