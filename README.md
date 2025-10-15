@@ -89,7 +89,7 @@ python main.py
 We welcome contributions! Feel free to fork this repository and submit pull requests.
 
 ## Video Link
-Video Link : https://drive.google.com/drive/folders/12EhYZRyeSeD1QZw37jC8Ic1BnwGostc9?usp=sharing
+Video Link : https://drive.google.com/file/d/1P3xqyXJpPlG41VCDFT5aG-z5CANeeDTr/view?usp=drive_link
 
 ---
 🚀 **Join us in the fight against food wastage!**
